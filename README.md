@@ -1,5 +1,10 @@
 # xyz_trajectory_map
 
-## Convert to Executable: pyinstaller --onefile --windowed --name="{app_name}" {script_name}
+## Homepage and file access
+[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/opeyemiman/TimeDistanceCalcPy/main)
 
-## Run in Terminal: python3 xyz_trajectory_map_v6.py
+
+
+## Main Notebook
+[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/opeyemiman/TimeDistanceCalcPy/main?urlpath=voila%2Frender%2FTimeDistanceCalc.ipynb)
+
